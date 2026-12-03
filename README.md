@@ -28,10 +28,17 @@ Self-paced · Lifetime access
 
 ## Current openings
 
-New roles are added here as each alert goes live on Instagram. Each one gets its own PDF guide, named with the date and the employer.
+*Shared 3 Dec 2026 · checked against live adverts on the day shared*
 
 | Employer | Role | Location | Salary | Visa sponsorship | Closing date | Guide |
 |---|---|---|---|---|---|---|
+| TP ICAP | Client Data Analyst 1 | Belfast · Hybrid | Not listed | Not stated | Not listed | [Open PDF](2026-12-03_UK_Data_Analyst_Roles.pdf) |
+| GMY TEA Ltd | Data Analyst | Shackleford, Surrey · Hybrid | £33,000–£36,000 | Licensed sponsor (ask) | Not listed | [Open PDF](2026-12-03_UK_Data_Analyst_Roles.pdf) |
+| Chelsea and Westminster NHS | Research Data Analyst | London | £57,528–£64,750 | Not stated | Check NHS Jobs | [Open PDF](2026-12-03_UK_Data_Analyst_Roles.pdf) |
+| Gallagher Re | Data Analyst/Engineer – Casualty Analytics | London · Hybrid | Not listed | Licensed sponsor (ask) | Not listed | [Open PDF](2026-12-03_UK_Data_Analyst_Roles.pdf) |
+| Moniepoint | Senior Data Analyst – Fraud | London | Not listed | Not stated | Not listed | [Open PDF](2026-12-03_UK_Data_Analyst_Roles.pdf) |
+| Lawhive | Senior Data Analyst, Product | London · Hybrid | £80,000–£100,000 | Not available | Not listed | [Open PDF](2026-12-03_UK_Data_Analyst_Roles.pdf) |
+| Wise | Lead Data Analyst – Risk & Controls | London · Hybrid | £75,000–£115,000 | Not stated | Not listed | [Open PDF](2026-12-03_UK_Data_Analyst_Roles.pdf) |
 
 ---
 
