@@ -58,6 +58,14 @@ Self-paced · Lifetime access
 
 ---
 
+## Free UK career guides
+
+| Guide | What it covers | Download |
+|---|---|---|
+| UK 3-Year Settlement Pathway | The new Earned Settlement rules: who can get ILR in 3 years, the mandatory requirements, and the timeline (checked 4 Dec 2026) | [Open PDF](UK_3-Year_Settlement_Pathway_Guide.pdf) |
+
+---
+
 ## How to read an alert
 
 - **Salary** is shown as the employer lists it (per year, before tax). "Not listed" means the advert gives no figure.
