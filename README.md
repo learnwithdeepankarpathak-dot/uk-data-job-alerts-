@@ -14,7 +14,7 @@ Shared on Instagram [@datawithdeepankar](https://www.instagram.com/datawithdeepa
 
 ### 30-Day Data Analyst Challenge · UK Edition
 
-<a href="https://wa.me/919079622142?text=Hi%20Deepankar%2C%20I%27m%20based%20in%20the%20UK%20and%20I%20want%20to%20become%20a%20job-ready%20Data%20Analyst%20in%2030%20days.%20Please%20share%20the%20details%20of%20the%2030-day%20challenge."><img src="uk-challenge-banner.png" alt="Start the 30-Day Data Analyst Challenge, UK Edition" width="720"></a>
+<a href="https://wa.me/919079622142?text=Hi%20Deepankar%2C%20I%27m%20based%20in%20the%20UK%20and%20I%20want%20to%20become%20a%20job-ready%20Data%20Analyst%20in%2030%20days.%20Please%20share%20the%20details%20of%20the%2030-day%20challenge."><img src="uk-challenge-banner.png" alt="Give me 30 days and I will take you from zero to job-ready" width="720"></a>
 
 **[Start the challenge on WhatsApp](https://wa.me/919079622142?text=Hi%20Deepankar%2C%20I%27m%20based%20in%20the%20UK%20and%20I%20want%20to%20become%20a%20job-ready%20Data%20Analyst%20in%2030%20days.%20Please%20share%20the%20details%20of%20the%2030-day%20challenge.)**
 
