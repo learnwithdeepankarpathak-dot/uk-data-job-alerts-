@@ -28,7 +28,23 @@ Self-paced · Lifetime access
 
 ## Current openings
 
-*Shared 3 Dec 2026 · checked against live adverts on the day shared*
+### 4 Dec 2026 · Data & AI roles
+
+*Checked against live adverts on the day shared*
+
+| Employer | Role | Location | Salary | Visa sponsorship | Closing date | Guide |
+|---|---|---|---|---|---|---|
+| Salt (via Reed) | AI Automation Engineer | London · Hybrid | £45,000–£55,000 | Not available | Not listed | [Open PDF](2026-12-04_UK_Data_AI_Roles.pdf) |
+| DWP | Data Analyst | 6 UK cities | £45,225–£47,362 | Not stated (SC clearance) | 21 Dec 2026 | [Open PDF](2026-12-04_UK_Data_AI_Roles.pdf) |
+| loveholidays | Applied AI Engineer | London · Hybrid | Not listed | Not stated | Not listed | [Open PDF](2026-12-04_UK_Data_AI_Roles.pdf) |
+| Triad Group | Data Analyst | Godalming / Milton Keynes / remote | Up to £65,000 | UK residents only (SC) | Not listed | [Open PDF](2026-12-04_UK_Data_AI_Roles.pdf) |
+| Triad Group | Senior Data Engineer | Godalming / Milton Keynes / remote | Up to £70,000 | UK residents only (SC) | Not listed | [Open PDF](2026-12-04_UK_Data_AI_Roles.pdf) |
+| Woven by Toyota | Machine Learning Engineer, MLOps | London · Hybrid | Not listed | Licensed sponsor (ask) | Not listed | [Open PDF](2026-12-04_UK_Data_AI_Roles.pdf) |
+| Epic Games | Machine Learning Intern (Research) | London · On-site | Paid | Not available | Ongoing | [Open PDF](2026-12-04_UK_Data_AI_Roles.pdf) |
+
+### 3 Dec 2026 · Data analyst roles
+
+*Checked against live adverts on the day shared*
 
 | Employer | Role | Location | Salary | Visa sponsorship | Closing date | Guide |
 |---|---|---|---|---|---|---|
