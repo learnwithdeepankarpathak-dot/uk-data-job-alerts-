@@ -28,6 +28,20 @@ Self-paced · Lifetime access
 
 ## Current openings
 
+### 6 Dec 2026 · Data & AI roles posted today
+
+*Every role was advertised as new on 6 December 2026. Tap **Apply** to open the advert.*
+
+| Employer | Role | Location | Salary | Visa sponsorship | Closing date | Apply | Guide |
+|---|---|---|---|---|---|---|---|
+| Trainline | Data Analyst | London · Hybrid | £50,000–£60,000 | Not stated | Not listed | [Apply](https://app.welcometothejungle.com/jobs/vlwCDP44/company) | [Open PDF](2026-12-06_UK_Data_AI_Roles.pdf) |
+| Ncounter (recruiter) | Data Engineer | Hampshire · On-site | £80,000–£90,000 | Not stated | Not listed | [Apply](https://www.dreamworkhq.com/jobs/data-engineer/united-kingdom) | [Open PDF](2026-12-06_UK_Data_AI_Roles.pdf) |
+| WPP Media | Data Engineer – Manager | London | Not listed | Not stated | Not listed | [Apply](https://job-boards.greenhouse.io/wppmedia/jobs/5254639008) | [Open PDF](2026-12-06_UK_Data_AI_Roles.pdf) |
+| British Transport Police | Data Architect – 12-month fixed term | London · Hybrid | £61,338 + £4,614 London allowance | Not stated | Not listed | [Apply](https://vacancies.btp.police.uk/jobs/job/Data-Architect-12-Month-Fixed-Term-Contract/1656) | [Open PDF](2026-12-06_UK_Data_AI_Roles.pdf) |
+| Tokio Marine HCC | Data Engineer – Underwriting Performance | London · 3+ days office | Not listed | Not stated | Not listed | [Apply](https://www.efinancialcareers.co.uk/jobs-UK-London-Data_Engineer.id24968325) | [Open PDF](2026-12-06_UK_Data_AI_Roles.pdf) |
+| Anglian Water | Data Engineer | Huntingdon / Lincoln · Hybrid | From £46,000 | Not stated | Not listed | [Apply](https://www.wearedevelopers.com/jobs/ext/4752911-data-engineer) | [Open PDF](2026-12-06_UK_Data_AI_Roles.pdf) |
+| IFS | Data Engineer – IFS Logistics | Staines-upon-Thames · Hybrid | Not listed | Not stated | Not listed | [Apply](https://www.shecodes.io/jobs/data-engineer-ifs-logistics-ifs-b6b69d) | [Open PDF](2026-12-06_UK_Data_AI_Roles.pdf) |
+
 ### 4 Dec 2026 · Data & AI roles
 
 *Checked against live adverts on the day shared*
