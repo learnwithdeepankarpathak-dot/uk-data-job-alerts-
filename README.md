@@ -28,6 +28,18 @@ Self-paced · Lifetime access
 
 ## Current openings
 
+### 9 Dec 2026 · Graduate roles at visa sponsors
+
+*Checked against live adverts on the day shared*
+
+| Employer | Role | Location | Salary | Visa sponsorship | Closing date | Guide |
+|---|---|---|---|---|---|---|
+| Lendable | FinTech Operations Graduate (Customer Support) | Chatham, Kent | Not listed | Licensed sponsor (ask) | ~1 Jan 2027 | [Open PDF](2026-12-09_UK_Graduate_Visa_Sponsor_Jobs.pdf) |
+| Lendable | Complaints Officer – Graduate | London | Not listed | Licensed sponsor (ask) | Not listed | [Open PDF](2026-12-09_UK_Graduate_Visa_Sponsor_Jobs.pdf) |
+| Canonical | Graduate Sales Development Representative (UK) | London · Office | Not listed | Licensed sponsor (ask) | Not listed | [Open PDF](2026-12-09_UK_Graduate_Visa_Sponsor_Jobs.pdf) |
+| KPMG UK | Graduate Audit Programme – Aberdeen (Autumn 2027) | Aberdeen · Hybrid | Competitive | Licensed sponsor (ask) | Rolling | [Open PDF](2026-12-09_UK_Graduate_Visa_Sponsor_Jobs.pdf) |
+| KPMG UK | Vacation Scheme – Tax (Glasgow, July 2027) | Glasgow · Hybrid | Paid | Student visa rules | Rolling | [Open PDF](2026-12-09_UK_Graduate_Visa_Sponsor_Jobs.pdf) |
+
 ### 6 Dec 2026 · Data & AI roles posted today
 
 *Every role was advertised as new on 6 December 2026. Tap **Apply** to open the advert.*
@@ -41,6 +53,7 @@ Self-paced · Lifetime access
 | Tokio Marine HCC | Data Engineer – Underwriting Performance | London · 3+ days office | Not listed | Not stated | Not listed | [Apply](https://www.efinancialcareers.co.uk/jobs-UK-London-Data_Engineer.id24968325) | [Open PDF](2026-12-06_UK_Data_AI_Roles.pdf) |
 | Anglian Water | Data Engineer | Huntingdon / Lincoln · Hybrid | From £46,000 | Not stated | Not listed | [Apply](https://www.wearedevelopers.com/jobs/ext/4752911-data-engineer) | [Open PDF](2026-12-06_UK_Data_AI_Roles.pdf) |
 | IFS | Data Engineer – IFS Logistics | Staines-upon-Thames · Hybrid | Not listed | Not stated | Not listed | [Apply](https://www.shecodes.io/jobs/data-engineer-ifs-logistics-ifs-b6b69d) | [Open PDF](2026-12-06_UK_Data_AI_Roles.pdf) |
+
 
 ### 4 Dec 2026 · Data & AI roles
 
