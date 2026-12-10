@@ -28,6 +28,29 @@ Self-paced · Lifetime access
 
 ## Current openings
 
+### 10 Dec 2026 · 124 UK startups hiring now
+
+*Open UK roles checked on 29 Nov 2026. The PDF lists all 124 companies, and every row has a direct **Apply** button to the careers page.*
+
+**[Open the full PDF (124 companies)](2026-12-10_UK_Startups_Hiring.pdf)**
+
+Biggest hirers on the list:
+
+| Company | City | Sector | Open UK roles | Apply | Guide |
+|---|---|---|---|---|---|
+| Deliveroo | London | Consumer / delivery | 139 | [Apply](https://job-boards.greenhouse.io/deliveroo) | [Open PDF](2026-12-10_UK_Startups_Hiring.pdf) |
+| Faculty | London | AI services | 87 | [Apply](https://jobs.ashbyhq.com/faculty) | [Open PDF](2026-12-10_UK_Startups_Hiring.pdf) |
+| Teya | London | Fintech / payments | 59 | [Apply](https://jobs.ashbyhq.com/teya) | [Open PDF](2026-12-10_UK_Startups_Hiring.pdf) |
+| Helsing | London | Defence / AI | 38 | [Apply](https://job-boards.greenhouse.io/helsing) | [Open PDF](2026-12-10_UK_Startups_Hiring.pdf) |
+| Omnea | London | SaaS / procurement | 33 | [Apply](https://jobs.ashbyhq.com/omnea) | [Open PDF](2026-12-10_UK_Startups_Hiring.pdf) |
+| Monzo | London | Fintech / banking | ~30 | [Apply](https://boards.greenhouse.io/embed/job_board?for=monzo) | [Open PDF](2026-12-10_UK_Startups_Hiring.pdf) |
+| Starling Bank | London | Fintech / banking | ~30 | [Apply](https://apply.workable.com/starling-bank/) | [Open PDF](2026-12-10_UK_Startups_Hiring.pdf) |
+| Encord | London | AI / data | ~28 | [Apply](https://www.ycombinator.com/companies/encord/jobs) | [Open PDF](2026-12-10_UK_Startups_Hiring.pdf) |
+| Allica Bank | London | Fintech / banking | 26 | [Apply](https://jobs.ashbyhq.com/allica-bank) | [Open PDF](2026-12-10_UK_Startups_Hiring.pdf) |
+| Capital on Tap | London | Fintech / lending | 25 | [Apply](https://job-boards.greenhouse.io/capitalontap) | [Open PDF](2026-12-10_UK_Startups_Hiring.pdf) |
+
+Visa sponsorship differs by role, so check each job post before applying. Griffin, Allica Bank, ClearBank and OakNorth are licensed banks (expect vetting). UFORCE, Faculty and Helsing defence roles may need UK security clearance.
+
 ### 9 Dec 2026 · Graduate roles at visa sponsors
 
 *Checked against live adverts on the day shared*
