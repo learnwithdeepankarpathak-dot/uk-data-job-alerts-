@@ -28,6 +28,19 @@ Self-paced · Lifetime access
 
 ## Current openings
 
+### 12 Dec 2026 · Remote data analyst jobs in the UK
+
+*Checked on 12 Dec 2026. UK remote usually means remote from inside the UK, and it does not come with a visa.*
+
+**[Open the full PDF](2026-12-12_UK_Remote_Data_Analyst_Jobs.pdf)**
+
+| Company | Role | Work type | Experience | Closing date | Apply | Guide |
+|---|---|---|---|---|---|---|
+| TELUS Digital | Online Data Analyst, United Kingdom | Remote, part-time contractor | Not specified (5+ years UK residency needed) | Not stated | [Apply](https://jobs.telusdigital.com/jobs/17271752-online-data-analyst-united-kingdom) | [Open PDF](2026-12-12_UK_Remote_Data_Analyst_Jobs.pdf) |
+| FDM Group | Data Analyst, remote in UK | Fully remote, 3-month contract | 3–5 years, BPSS clearance | Not stated (runs to 31 Mar 2027) | [Apply](https://careers.fdmgroup.com/vacancies/3401/data-analyst-remote.html) | [Open PDF](2026-12-12_UK_Remote_Data_Analyst_Jobs.pdf) |
+| Zilch, GitLab, Synthesia, Affirm | Remote Data Analyst vacancies | Remote UK | Mostly 3–5 years | Varies | [Open links](https://askbengaluru.com/uk/remote-data-analyst-jobs/) | [Open PDF](2026-12-12_UK_Remote_Data_Analyst_Jobs.pdf) |
+| Reed | Data / Business / Data Quality Analyst | Remote UK | Mixed, often 2+ years | Varies | [Search](https://www.reed.co.uk/jobs/remote-data-analyst-jobs?isEasyApply=true&keywords=data+analyst&q=data+analyst&workingOption=remote) | [Open PDF](2026-12-12_UK_Remote_Data_Analyst_Jobs.pdf) |
+
 ### 10 Dec 2026 · 124 UK startups hiring now
 
 *Open UK roles checked on 29 Nov 2026. The PDF lists all 124 companies, and every row has a direct **Apply** button to the careers page.*
