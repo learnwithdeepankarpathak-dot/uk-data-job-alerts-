@@ -28,6 +28,29 @@ Self-paced · Lifetime access
 
 ## Current openings
 
+### 14 Dec 2026 · 12 UK data analyst jobs closing soon
+
+*Checked for the 13–14 Dec 2026 update. Every role closes after 14 December, so apply this week. Some links open a job-board search: type the exact role title there.*
+
+**[Open the full PDF](2026-12-14_UK_Data_Analyst_Jobs.pdf)**
+
+| Employer | Role | Location | Salary | Visa sponsorship | Closing date | Apply | Guide |
+|---|---|---|---|---|---|---|---|
+| DWP Digital | Data Analyst | Leeds / other DWP hubs | £45,225–£47,362 | Not stated (SC clearance) | 21 Dec 2026 | [Apply](https://www.jobs.service.gov.uk/jobs/6b13e508bd563bc116c1320b) | [Open PDF](2026-12-14_UK_Data_Analyst_Jobs.pdf) |
+| DWP Digital | Data Analyst | Leeds | £45,225 | Not stated (clearance) | 18 Dec 2026 | [Apply](https://www.jobs.service.gov.uk/jobs/6b14c150e312fcc9e022f6bf) | [Open PDF](2026-12-14_UK_Data_Analyst_Jobs.pdf) |
+| DCMS | Data Analyst | Manchester or Bristol | £36,734–£40,344 | Not stated | 20 Dec 2026 | [Apply](https://corporatejob.uk/jobs?page=1&q=data+analyst&radius=10&sort=newest&type=paid) | [Open PDF](2026-12-14_UK_Data_Analyst_Jobs.pdf) |
+| Aberdeenshire Council | Data Analyst | Aberdeenshire | £41,708–£44,072 | Not stated | 23 Dec 2026 | [Apply](https://corporatejob.uk/jobs?page=1&q=data+analyst&radius=10&sort=newest&type=paid) | [Open PDF](2026-12-14_UK_Data_Analyst_Jobs.pdf) |
+| Government Property Agency | HR Systems & Data Analyst | Birmingham / Leeds / Manchester / Nottingham | £37,260–£40,894 | Not stated | 20 Dec 2026 | [Apply](https://corporatejob.uk/jobs?page=1&q=data+analyst&radius=10&sort=newest&type=paid) | [Open PDF](2026-12-14_UK_Data_Analyst_Jobs.pdf) |
+| Royal Free London NHS | Renal Data System Administrator & Data Analyst (Band 4) | London | £34,186 | Not stated | 21 Dec 2026 | [Apply](https://corporatejob.uk/jobs?page=1&q=data+analyst&radius=10&sort=newest&type=paid) | [Open PDF](2026-12-14_UK_Data_Analyst_Jobs.pdf) |
+| Co-op | Technical Solutions & Insights Data Analyst | Home-based (UK) | £30,000–£35,000 | Not stated | 24 Dec 2026 | [Apply](https://ukretailjobs.co.uk/jobs/technical-solutions-and-insights-data-analyst-co-op-home-based) | [Open PDF](2026-12-14_UK_Data_Analyst_Jobs.pdf) |
+| FCMS | Data Analyst | Blackpool · Hybrid | £36,000–£38,000 | Not available | 30 Dec 2026 | [Apply](https://corporatejob.uk/jobs?page=1&q=data+analyst&sort=newest&type=paid) | [Open PDF](2026-12-14_UK_Data_Analyst_Jobs.pdf) |
+| Atom Learning | Data Analyst | London | Not listed | Not stated | 27 Dec 2026 | [Apply](https://corporatejob.uk/jobs?page=1&q=data+analyst&radius=10&sort=newest&type=paid) | [Open PDF](2026-12-14_UK_Data_Analyst_Jobs.pdf) |
+| Schlumberger | HR Data Analyst Intern | London · Hybrid | Not listed | Not stated | 21 Dec 2026 | [Apply](https://corporatejob.uk/jobs?page=1&q=data+analyst&radius=10&sort=newest&type=paid) | [Open PDF](2026-12-14_UK_Data_Analyst_Jobs.pdf) |
+| Greater Thameslink Railway | Data Analyst | London · Hybrid | Competitive | Not stated | 24 Dec 2026 | [Apply](https://uk.indeed.com/q-data-analyst-2026-jobs.html) | [Open PDF](2026-12-14_UK_Data_Analyst_Jobs.pdf) |
+| AECOM | Digital Data Analyst | Birmingham · Hybrid | Not listed | Not stated | Not listed | [Apply](https://www.remjobs.works/jobs/visa-sponsorship/united-kingdom/data) | [Open PDF](2026-12-14_UK_Data_Analyst_Jobs.pdf) |
+
+Most of these roles do not mention visa sponsorship, and FCMS says it is not available. Civil Service roles may need UK residency for security clearance. Ask the employer before you apply.
+
 ### 12 Dec 2026 · Remote data analyst jobs in the UK
 
 *Checked on 12 Dec 2026. UK remote usually means remote from inside the UK, and it does not come with a visa.*
