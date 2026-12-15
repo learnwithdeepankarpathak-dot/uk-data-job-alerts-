@@ -26,7 +26,38 @@ Self-paced · Lifetime access
 
 ---
 
+<div align="center">
+
+### December Sale is live!
+
+Interview kits for **SQL · Power BI · Python · Data Engineering**, with real interview questions, scenarios and answers.
+
+UK prices and combo deals on WhatsApp.
+
+<a href="https://wa.me/919079622142?text=Hi%20Deepankar%2C%20I%27m%20based%20in%20the%20UK.%20Please%20share%20the%20December%20Sale%20details%20for%20the%20interview%20kits."><img src="https://img.shields.io/badge/Details%20on%20WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Details on WhatsApp" height="44"></a>
+
+</div>
+
+---
+
 ## Current openings
+
+### 15 Dec 2026 · UK Data Analytics Jobs, Remote + On-site: 6 openings (3 remote, 3 on-site)
+
+*Checked on 15 Dec 2026. UK remote means remote from inside the UK, and it does not come with a visa.*
+
+**[Open the full PDF](2026-12-15_UK_Data_Analytics_Jobs_Remote_Onsite.pdf)**
+
+| Employer | Role | Location | Salary | Visa sponsorship | Closing date | Apply |
+|---|---|---|---|---|---|---|
+| Everway | Data Analyst | UK · Fully remote | £ Competitive + bonus | No (UK right to work needed) | Not stated | [Apply](https://job-boards.greenhouse.io/everway/jobs/4734389006) |
+| Mozilla | Contract Senior Data Analyst, Firefox | UK · Remote contract | £58,500–£78,000 | Not stated | Not stated | [Apply](https://job-boards.greenhouse.io/mozilla/jobs/8324476) |
+| Aker Systems | Lead Data Analyst | UK · Home-based | Competitive | No (British/dual citizenship + SC) | Not stated | [Apply](https://job-boards.eu.greenhouse.io/akersystems/jobs/4906029101) |
+| AWD online (Civil Service) | Lead Data Analyst (AWDO-P15444) | South London / regional hubs | £61,447 London · £56,587 outside | Not stated | 20 Dec 2026 | [Apply](https://www.civilservicejobs.service.gov.uk/csr/jobs.cgi?jcode=2021556) |
+| Aberdeenshire Council | Data Analyst | Aberdeenshire, Scotland | £41,708–£44,072 | Not stated | 23 Dec 2026 | [Apply](https://corporatejob.uk/job?id=56358) |
+| Tesco | Data Analyst – Price & Promotions | Welwyn Garden City · 60% office | Not disclosed | Not stated | 28 Dec 2026 | [Apply](https://uk.linkedin.com/jobs/view/data-analyst-price-promotions-at-tesco-4501224212) |
+
+Everway does not sponsor visas and Aker Systems needs British or dual citizenship. The others do not mention sponsorship, so ask the employer before you apply.
 
 ### 14 Dec 2026 · 12 UK data analyst jobs closing soon
 
