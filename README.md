@@ -42,6 +42,23 @@ UK prices and combo deals on WhatsApp.
 
 ## Current openings
 
+### 17 Dec 2026 · 6 new UK data jobs posted 16–17 Dec (3 remote, 3 on-site)
+
+*Every role was advertised on 16 or 17 December 2026. UK remote means remote from inside the UK, and it does not come with a visa.*
+
+**[Open the full PDF](2026-12-17_UK_Data_Jobs_Remote_Onsite.pdf)**
+
+| Employer | Role | Location | Salary | Visa sponsorship | Closing date | Apply |
+|---|---|---|---|---|---|---|
+| Colibri Digital | Data Engineer | UK · Remote-first (UK residents) | Not stated | Not stated (UK-based only) | Not stated | [Apply](https://www.workfromanywhere.co/go/job/163496/?placement=single_top) |
+| Sterling Manhattan (agency) | Data Analyst | England · Home-based | £40,000–£55,000 + benefits | Not stated | Not stated | [Apply](https://www.computerwork.com/gb/en/JobLanding.aspx?jid=3AE708E3E5370909DD&r=A04B5926CBB7A393&src=) |
+| MRP Technology (agency) | Data Analyst, public-sector client | UK · 100% remote | Not stated | Not stated (BPSS needed) | Not stated | [Search](https://www.computerwork.com/gb/en/find-jobs-in-United-Kingdom/DATA-ANALYST-78D8D6F287D0879FDA/) |
+| Nicholas Associates Graduate Placements | Data Analyst | London | £28,000–£30,000 | Not stated | 15 Jan 2027 | [Apply](https://jobs.co.uk/job/data-analyst-nicholas-associates-graduate-placements--691916a5-18e8-4e87-b8aa-c28c13add569) |
+| Gleeson (recruiter) | Interim Finance & Data Analyst | Leicester · 5 days on-site | £300–£350/day (inside IR35) | Not stated | Not stated | [Apply](https://www.contractoruk.com/job/573277-interim_finance_data_analyst) |
+| MASS Consultants | Data Analyst | Corsham, Wiltshire · On-site | Depends on experience | Not stated | Not stated | [Search](https://www.computerjobs.com/gb/en/search-jobs-in-Wiltshire%2C-United-Kingdom/DATA-ANALYST-C6973388C59D1E392B/) |
+
+None of these adverts confirms visa sponsorship, so ask the employer or recruiter before you apply. The Nicholas Associates role is the graduate option; the others ask for experience. **Search** links open a job-board search: type the role title and company there.
+
 ### 15 Dec 2026 · UK Data Analytics Jobs, Remote + On-site: 6 openings (3 remote, 3 on-site)
 
 *Checked on 15 Dec 2026. UK remote means remote from inside the UK, and it does not come with a visa.*
