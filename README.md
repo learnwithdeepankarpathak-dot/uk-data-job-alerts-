@@ -28,19 +28,52 @@ Self-paced · Lifetime access
 
 <div align="center">
 
-### December Sale is live!
+### Christmas Sale is live! 🎄
 
-Interview kits for **SQL · Power BI · Python · Data Engineering**, with real interview questions, scenarios and answers.
+<a href="https://wa.me/919079622142?text=Hi%20Deepankar%2C%20I%27m%20based%20in%20the%20UK.%20Please%20share%20the%20Christmas%20Sale%20details."><img src="uk-christmas-sale-kits.png" alt="Christmas Sale: every interview kit £9. Details on WhatsApp" width="720"></a>
 
-UK prices and combo deals on WhatsApp.
+Interview kits for **£9 each**: SQL · Power BI · Python · Excel · Data Engineering · Data Modelling · AI & ML
 
-<a href="https://wa.me/919079622142?text=Hi%20Deepankar%2C%20I%27m%20based%20in%20the%20UK.%20Please%20share%20the%20December%20Sale%20details%20for%20the%20interview%20kits."><img src="https://img.shields.io/badge/Details%20on%20WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Details on WhatsApp" height="44"></a>
+<a href="https://wa.me/919079622142?text=Hi%20Deepankar%2C%20I%27m%20based%20in%20the%20UK.%20Please%20share%20the%20Christmas%20Sale%20details."><img src="https://img.shields.io/badge/Details%20on%20WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Details on WhatsApp" height="44"></a>
 
 </div>
 
 ---
 
 ## Current openings
+
+### 18 Dec 2026 · UK Data Analyst Hiring Update: 6 recent vacancies
+
+**[Open the full PDF with all 6 jobs](2026-12-18_UK_Data_Analyst_Hiring_Update.pdf)** · Latest snapshot: 16–18 December 2026
+
+UK snapshot on 17–18 Dec: one tracker counted 69 live Data Analyst roles across 56 employers, with typical advertised pay around £42,890. Below are 6 recent vacancies at Valeo Foods, Babcock, Live Nation, London Borough of Bexley and BAE Systems.
+
+Tap **Apply** to open the listing. Tap **Open PDF** for that company's one-page job details.
+
+| # | Employer | Role | Location | Salary | Closes | Apply | Company PDF |
+|---|---|---|---|---|---|---|---|
+| 1 | **Valeo Foods Group** | Group Senior Data Analyst | London · Hybrid | Not stated | Not stated | [**Apply**](https://aworkado.co/job/group-senior-data-analyst-568094) | [Open PDF](2026-12-18_UK_Data_Analyst_Hiring_Update/01_Valeo_Foods_Group_Group_Senior_Data_Analyst.pdf) |
+| 2 | **Babcock International** | Senior Data Analyst | Stoke Gifford, Bristol | £44,000–£55,000 + benefits | Not stated | [**Apply**](https://job-in.uk/senior-data_bristol-c34617/2026-12-babcock-international-group_i58306238) | [Open PDF](2026-12-18_UK_Data_Analyst_Hiring_Update/02_Babcock_International_Senior_Data_Analyst.pdf) |
+| 3 | **Babcock International** | Data Analyst | Chatham / Medway, Kent · Hybrid | £41,000 + benefits | 4 Jan 2027 | [**Apply**](https://careersindefence.com/jobs/data-analyst-babcock-medway) | [Open PDF](2026-12-18_UK_Data_Analyst_Hiring_Update/03_Babcock_International_Data_Analyst.pdf) |
+| 4 | **Live Nation** | Business Intelligence Analyst | Farringdon, London | £53,000–£69,000 (Glassdoor listing) | 4 Jan 2027 (may close early) | [**Apply**](https://www.glassdoor.co.uk/Job/gb-business-intelligence-data-analyst-jobs-SRCH_IL.0%2C2_IN2_KO3%2C37.htm) | [Open PDF](2026-12-18_UK_Data_Analyst_Hiring_Update/04_Live_Nation_Business_Intelligence_Analyst.pdf) |
+| 5 | **London Borough of Bexley** | Data Analyst | Bexleyheath, Greater London | £40,119–£46,083 | Not stated | [**Apply**](https://everyjobnow.com/uk/jobs/role/data-analyst) | [Open PDF](2026-12-18_UK_Data_Analyst_Hiring_Update/05_London_Borough_of_Bexley_Data_Analyst.pdf) |
+| 6 | **BAE Systems** | Application & Reporting Analyst | Samlesbury, Lancashire · Hybrid | £45,244 | Not stated | [**Apply**](https://everyjobnow.com/uk/jobs/role/data-analyst) | [Open PDF](2026-12-18_UK_Data_Analyst_Hiring_Update/06_BAE_Systems_Application_Reporting_Analyst.pdf) |
+
+> None of these listings confirms visa sponsorship, so check the right-to-work wording before you apply. Babcock and BAE Systems are defence employers and may need security clearance. The Live Nation link opens a Glassdoor search, and the Bexley and BAE Systems links open a live UK Data Analyst list: type the role and employer there. Never pay recruitment or application fees.
+
+<div align="center">
+
+**Give me 30 days and I will take you from Zero to a Job-Ready Data Analyst**
+
+<a href="https://wa.me/919079622142?text=Hi%20Deepankar%2C%20I%27m%20based%20in%20the%20UK%20and%20I%20want%20to%20become%20a%20job-ready%20Data%20Analyst%20in%2030%20days.%20Please%20share%20the%20details%20of%20the%2030-day%20challenge."><img src="uk-challenge-banner.png" alt="Start the 30-Day Data Analyst Challenge, UK Edition" width="560"></a>
+
+**[Start the conversation on WhatsApp ›](https://wa.me/919079622142?text=Hi%20Deepankar%2C%20I%27m%20based%20in%20the%20UK%20and%20I%20want%20to%20become%20a%20job-ready%20Data%20Analyst%20in%2030%20days.%20Please%20share%20the%20details%20of%20the%2030-day%20challenge.)**
+
+SQL Server + Power BI from scratch · CV-ready projects · UK interview prep
+
+</div>
+
+---
 
 ### 17 Dec 2026 · 6 new UK data jobs posted 16–17 Dec (3 remote, 3 on-site)
 
