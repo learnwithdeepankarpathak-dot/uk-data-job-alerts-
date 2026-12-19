@@ -16,19 +16,9 @@ Shared on Instagram [@datawithdeepankar](https://www.instagram.com/datawithdeepa
 
 <a href="https://wa.me/message/7WJ5HXNPDD5SA1"><img src="uk-year-end-sale-kits.png" alt="Year-End Sale: crack your next data interview for just £9. Every interview kit, usually £25, now £9" width="760"></a>
 
-**Crack your next data interview for just £9.**
-
-SQL Server · Power BI · Python · Excel · Data Engineering · Data Modelling · AI & ML
-
-130 SQL Server, 135 Power BI and 96 Data Engineering questions, solved and explained, plus practice files
-
-✅ Free sample PDF before you buy &nbsp;·&nbsp; ✅ Secure payment link &nbsp;·&nbsp; ✅ Kit delivered to you on WhatsApp
-
 <a href="https://wa.me/message/7WJ5HXNPDD5SA1"><img src="https://img.shields.io/badge/Get%20details%20on%20WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Get details on WhatsApp" height="44"></a>
 
-*By Deepankar Pathak, Senior Data Engineer · Microsoft certified: DP-203 · DP-600 · PL-300*
-
-**Need help in the data domain?** Career guidance, interview preparation, CV review or choosing what to learn next. [Drop us a message](https://wa.me/message/7WJ5HXNPDD5SA1) and our team will connect with you. UK learners welcome.
+**Need help in the data domain?**<br>Drop us a [message on WhatsApp](https://wa.me/message/7WJ5HXNPDD5SA1) and our team will connect with you.
 
 </div>
 
