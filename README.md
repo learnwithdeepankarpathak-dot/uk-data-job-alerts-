@@ -12,22 +12,6 @@ Shared on Instagram [@datawithdeepankar](https://www.instagram.com/datawithdeepa
 
 <div align="center">
 
-### 30-Day Data Analyst Challenge · UK Edition
-
-<a href="https://wa.me/919079622142?text=Hi%20Deepankar%2C%20I%27m%20based%20in%20the%20UK%20and%20I%20want%20to%20become%20a%20job-ready%20Data%20Analyst%20in%2030%20days.%20Please%20share%20the%20details%20of%20the%2030-day%20challenge."><img src="uk-challenge-banner.png" alt="Give me 30 days and I will take you from zero to job-ready" width="720"></a>
-
-**[Start the challenge on WhatsApp](https://wa.me/919079622142?text=Hi%20Deepankar%2C%20I%27m%20based%20in%20the%20UK%20and%20I%20want%20to%20become%20a%20job-ready%20Data%20Analyst%20in%2030%20days.%20Please%20share%20the%20details%20of%20the%2030-day%20challenge.)**
-
-Learn SQL Server and Power BI from zero · Build CV-ready projects · Prepare for UK data analyst interviews
-
-Self-paced · Lifetime access
-
-</div>
-
----
-
-<div align="center">
-
 ### 🎄 Year-End Sale is live: every interview kit ~~£25~~ **£9**
 
 <a href="https://wa.me/message/7WJ5HXNPDD5SA1"><img src="uk-year-end-sale-kits.png" alt="Year-End Sale: crack your next data interview for just £9. Every interview kit, usually £25, now £9" width="760"></a>
@@ -88,17 +72,6 @@ Tap **Apply** to open the listing. Tap **Open PDF** for that company's one-page 
 
 > None of these listings confirms visa sponsorship, so check the right-to-work wording before you apply. Babcock and BAE Systems are defence employers and may need security clearance. The Live Nation link opens a Glassdoor search, and the Bexley and BAE Systems links open a live UK Data Analyst list: type the role and employer there. Never pay recruitment or application fees.
 
-<div align="center">
-
-**Give me 30 days and I will take you from Zero to a Job-Ready Data Analyst**
-
-<a href="https://wa.me/919079622142?text=Hi%20Deepankar%2C%20I%27m%20based%20in%20the%20UK%20and%20I%20want%20to%20become%20a%20job-ready%20Data%20Analyst%20in%2030%20days.%20Please%20share%20the%20details%20of%20the%2030-day%20challenge."><img src="uk-challenge-banner.png" alt="Start the 30-Day Data Analyst Challenge, UK Edition" width="560"></a>
-
-**[Start the conversation on WhatsApp ›](https://wa.me/919079622142?text=Hi%20Deepankar%2C%20I%27m%20based%20in%20the%20UK%20and%20I%20want%20to%20become%20a%20job-ready%20Data%20Analyst%20in%2030%20days.%20Please%20share%20the%20details%20of%20the%2030-day%20challenge.)**
-
-SQL Server + Power BI from scratch · CV-ready projects · UK interview prep
-
-</div>
 
 ---
 
