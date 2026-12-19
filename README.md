@@ -18,7 +18,9 @@ Shared on Instagram [@datawithdeepankar](https://www.instagram.com/datawithdeepa
 
 <a href="https://wa.me/message/7WJ5HXNPDD5SA1"><img src="https://img.shields.io/badge/Get%20details%20on%20WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Get details on WhatsApp" height="44"></a>
 
-**Need help in the data domain?**<br>Drop us a [message on WhatsApp](https://wa.me/message/7WJ5HXNPDD5SA1) and our team will connect with you.
+> **Stuck in your data job search? You don't have to do it alone.**<br>
+> 🎯 Mock interviews &nbsp;·&nbsp; 📘 Free sample kits &nbsp;·&nbsp; 🤝 1:1 career guidance<br>
+> [**Message us on WhatsApp**](https://wa.me/message/7WJ5HXNPDD5SA1) and our team will help you land your data role.
 
 </div>
 
