@@ -28,19 +28,46 @@ Self-paced · Lifetime access
 
 <div align="center">
 
-### Christmas Sale is live! 🎄
+### 🎄 Year-End Sale is live: every interview kit ~~£25~~ **£9**
 
-<a href="https://wa.me/919079622142?text=Hi%20Deepankar%2C%20I%27m%20based%20in%20the%20UK.%20Please%20share%20the%20Christmas%20Sale%20details."><img src="uk-christmas-sale-kits.png" alt="Christmas Sale: every interview kit £9. Details on WhatsApp" width="720"></a>
+<a href="https://wa.me/message/7WJ5HXNPDD5SA1"><img src="uk-year-end-sale-kits.png" alt="Year-End Sale: crack your next data interview for just £9. Every interview kit, usually £25, now £9" width="760"></a>
 
-Interview kits for **£9 each**: SQL · Power BI · Python · Excel · Data Engineering · Data Modelling · AI & ML
+**Crack your next data interview for just £9.**
 
-<a href="https://wa.me/919079622142?text=Hi%20Deepankar%2C%20I%27m%20based%20in%20the%20UK.%20Please%20share%20the%20Christmas%20Sale%20details."><img src="https://img.shields.io/badge/Details%20on%20WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Details on WhatsApp" height="44"></a>
+SQL Server · Power BI · Python · Excel · Data Engineering · Data Modelling · AI & ML
+
+130 SQL Server, 135 Power BI and 96 Data Engineering questions, solved and explained, plus practice files
+
+✅ Free sample PDF before you buy &nbsp;·&nbsp; ✅ Secure payment link &nbsp;·&nbsp; ✅ Kit delivered to you on WhatsApp
+
+<a href="https://wa.me/message/7WJ5HXNPDD5SA1"><img src="https://img.shields.io/badge/Get%20details%20on%20WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Get details on WhatsApp" height="44"></a>
+
+*By Deepankar Pathak, Senior Data Engineer · Microsoft certified: DP-203 · DP-600 · PL-300*
+
+**Need help in the data domain?** Career guidance, interview preparation, CV review or choosing what to learn next. [Drop us a message](https://wa.me/message/7WJ5HXNPDD5SA1) and our team will connect with you. UK learners welcome.
 
 </div>
 
 ---
 
 ## Current openings
+
+### 19 Dec 2026 · UK Data Analyst Job Alert: 6 roles (remote and hybrid)
+
+**[Open the full PDF](2026-12-19_UK_Data_Analyst_Jobs.pdf)** · Checked 19 December 2026
+
+| # | Employer | Role | Location | Work mode | Salary | Posted | Closes | Apply |
+|---|---|---|---|---|---|---|---|---|
+| 1 | **ORX UK Ltd** | Data Analyst | Bath | Hybrid | Not disclosed | 19 Dec 2026 | 6 Jan 2027, 16:00 | [**Apply**](https://uk.indeed.com/jobs?q=ORX+UK+Ltd+Data+Analyst&l=Bath) |
+| 2 | **Morgan McKinley** | Data Analyst (6-month FTC) | Gloucester | Hybrid (4 days office) | £30,000–£40,000 | 19 Dec 2026 | Not stated | [**Apply**](https://www.morganmckinley.com/uk/jobs/gloucestershire/data-analyst-ftc/1106788) |
+| 3 | **Rotork** | Data Analyst (contract) | Manchester | Hybrid | Not disclosed | 18 Dec 2026 | Not stated | [**Apply**](https://careers.smartrecruiters.com/Rotork1) |
+| 4 | **Sporty Group** | Senior Data Analyst | UK / EMEA | Remote | Not disclosed | 18 Dec 2026 | Not stated | [**Apply**](https://job-boards.eu.greenhouse.io/sportygroup/jobs/5060202101) |
+| 5 | **Version 1** | Data Analyst | Manchester / Edinburgh | Hybrid | Not disclosed | 18 Dec 2026 | Not stated | [**Apply**](https://jobs.smartrecruiters.com/version1/744000167869659-data-analyst) |
+| 6 | **loveholidays** | Senior Data Analyst | London | Hybrid (3 days office) | Not disclosed | 18 Dec 2026 | Not stated | [**Apply**](https://jobs.ashbyhq.com/loveholidays) |
+
+> ORX takes applications through Indeed: search the listing there and apply from it. The Rotork and loveholidays links open their careers pages: look for the role title there. None of these listings confirms visa sponsorship, so check the right-to-work wording before you apply.
+
+---
 
 ### 18 Dec 2026 · UK Data Analyst Hiring Update: 6 recent vacancies
 
